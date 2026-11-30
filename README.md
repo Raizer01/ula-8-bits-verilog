@@ -40,7 +40,3 @@ gtkwave tb_ULA.vcd
 ## Resultados já registrados
 
 A pasta `resultados/` contém o arquivo VCD fornecido com o projeto. As quatro capturas originais das simulações (somador/subtrator, multiplicador, divisor e comparador), em formato WEBP, estão no pacote ZIP do projeto e podem ser adicionadas a esta pasta pelo upload de arquivos do GitHub.
-
-## Observação
-
-Os arquivos Verilog foram incluídos sem alteração em relação aos arquivos fornecidos para organização do repositório. O testbench atual aplica os estímulos que estão descritos no próprio arquivo; portanto, a lista de operações previstas não significa, por si só, que todas elas já tenham sido exercitadas pela bancada.
